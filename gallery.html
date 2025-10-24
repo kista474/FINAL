@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ArtNest — Gallery</title>
+  <link rel="stylesheet" href="stylesg.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="logo-link"><img src="artnest-high-resolution-logo-transparent.png" alt="ArtNest" class="logo"></a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About US</a>
+      <a href="contact.html">Contact US</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    
+    <section class="grid">
+      <div>
+        <div class="card purple">
+            <h1 class="page-title">Gallery</h1>
+          <h2>Post drawing</h2>
+          <p class="muted">See community drawings, rate them with stars, and add your own. (All data stored locally in your browser for this preview.)</p>
+          <form class="form" action="#" onsubmit="return false;">
+            <label>Title <input type="text" placeholder ="e.g. Grass-Wonder"></label>
+            <label>Your name (display) <input type="text" placeholder="e.g. Kista"></label>
+         <div class="another">   
+            <label>Image (jpg/png)</label> <div class="file-row"><input type="file" accept="image/*"></div>
+        </div>
+        <br>
+        <label>Description <input type="text" placeholder="Short description (optional)"></label>
+            <div class="actions">
+              <button class="btn btn-primary">Post drawing</button>
+              <button type="reset" class="btn btn-ghost">Clear</button>
+            </div>
+          </form>
+        </div>
+        <br>
+        <div class="card purple small">
+          <p style="font-size: 1.7rem; font-weight: 700;">No drawings yet. Post the first one!</p>
+        </div>
+      </div>
+<div>
+      <aside class="card purple sidebar">
+        <h3>How ratings work</h3>
+        <p>Click stars on a post to rate 1–5. Your rating is saved to your browser only. Average rating shows under each post.</p>
+      </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

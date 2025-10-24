@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: url('papel\ de\ parede\ de\ anime.jfif') repeat;
+  background-size: cover;
+  color: #111;
+}
+
+.site-header {
+  background: rgba(0, 255, 255, 0.8); 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  border-radius: 100px;     
+  margin: 20px 40px; 
+}
+
+.site-header {
+  background: rgba(0, 255, 255, 0.8); 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  border-radius: 100px;     
+  margin: 20px 40px; 
+}
+
+
+.logo {
+  height: 70px;
+  width: auto;
+}
+.site-nav {
+  display: flex;
+  gap: 2rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-left: 20px;
+}
+
+.site-nav a:hover {
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.card {
+  background-color: rgba(100, 100, 255, 0.8);
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 800px;
+  width: 100%;
+  color: #000;
+}
+
+.card h1, .card h2 {
+  margin-bottom: 1rem;
+}
+
+.card p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.bullets {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.bullets li {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}

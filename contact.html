@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ArtNest — Contact</title>
+  <link rel="stylesheet" href="stylesc.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="logo-link"><img src="artnest-high-resolution-logo-transparent.png" alt="ArtNest" class="logo"></a>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About US</a>
+      <a href="contact.html">Contact US</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card purple wide">
+      <h1>Contact us</h1>
+      <p>Have questions or want to collaborate? Send a message using the form and it will open an email draft.</p>
+
+      <form class="form" action="mailto:contact@artnest.com" method="get" enctype="text/plain">
+        <label>Your name <input type="text" name="name" required></label>
+        <label>Your email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="6" required></textarea></label>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Send email</button>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

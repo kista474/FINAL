@@ -1,0 +1,51 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>ArtNest — Log in</title>  
+    <link rel="stylesheet" href="stylesl.css">  
+</head>  
+<body>  
+    <header class="site-header">  
+        <img src="artnest-high-resolution-logo-transparent.png" alt="ArtNest Logo" class="logo">  
+        <nav class="site-nav">  
+            <a href="index.html">Home</a>  
+            <a href="gallery.html">Gallery</a>  
+            <a href="about.html">About US</a>  
+            <a href="contact.html">Contact US</a>  
+            <a href="login.html">Log in</a>  
+        </nav>  
+    </header>  
+  
+    <main class="container">  
+        <div class="card">  
+            <h1>Log in</h1>  
+            <form class="form" action="login-process.php" method="POST">  
+                <label for="email">  
+                    Email:  
+                    <input type="email" id="email" name="email" required>  
+                </label>  
+  
+                <label for="user_password">  
+                    Password:  
+                    <input type="password" id="user_password" name="user_password" required>  
+                </label>  
+  
+                <div class="row">  
+                    <div class="inline">  
+                        <input type="checkbox" id="remember_me" name="remember_me">  
+                        <label for="remember_me">Remember Me</label>  
+                    </div>  
+                    <a href="forgot-password.html">Forgot Password?</a>  
+                </div>  
+  
+                <div class="actions">  
+                    <button type="submit" class="btn btn-primary">Log in</button>  
+                    <a href="signup.html" class="btn btn-ghost">Sign Up</a>  
+                </div>  
+            </form>  
+        </div>  
+    </main>  
+</body>  
+</html>  

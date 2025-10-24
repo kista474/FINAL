@@ -1,0 +1,131 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: url("papel\ de\ parede\ de\ anime.jfif") center/cover fixed;
+  color: #000;
+}
+
+
+.site-header {
+  background: rgba(0, 255, 255, 0.8); 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  border-radius: 100px;     
+  margin: 20px 40px; 
+}
+
+
+.logo {
+  height: 70px;
+  width: auto;
+}
+.site-nav {
+  display: flex;
+  gap: 2rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-left: 20px;
+}
+
+.site-nav a:hover {
+  color: #4444ff;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px;
+}
+
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+}
+
+
+.card {
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+
+.purple {
+  background: rgba(100, 80, 255, 0.8);
+  flex: 1;
+  min-width: 400px;
+}
+
+.blue {
+  background: rgba(0, 80, 255, 0.8);
+  margin-top: 20px;
+  padding: 70px;
+  border-radius: 20px;
+}
+
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.lead {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+
+.btn {
+  text-decoration: none;
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  margin-right: 15px;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #3b5bff;
+  color: white;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 2px solid black;
+  color: black;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+
